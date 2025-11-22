@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Climate-Driven Infectious Disease Prediction Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">Disease Prediction Platform</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link active">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="hero">
+                <h1 class="hero-title">Climate-Driven Infectious Disease Prediction Platform</h1>
+                <p class="hero-subtitle">
+                    AI-powered forecasting system designed to predict the spread of climate-sensitive 
+                    infectious diseases—such as malaria and dengue—1 to 2 weeks in advance.
+                </p>
+                <p class="hero-description">
+                    Empowering public health agencies with actionable, early-warning intelligence 
+                    to support timely interventions and preventive actions.
+                </p>
+            </section>
+
+            <!-- Quick Stats -->
+            <section class="stats-section">
+                <div class="stats-grid">
+                    <div class="stat-card">
+                        <h3 class="stat-number" id="totalHotspots">10</h3>
+                        <p class="stat-label">Active Hotspots</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number stat-high" id="highRiskAreas">4</h3>
+                        <p class="stat-label">High Risk Areas</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" id="forecastDays">14</h3>
+                        <p class="stat-label">Forecast Period (Days)</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3 class="stat-number" id="diseasesTracked">2</h3>
+                        <p class="stat-label">Diseases Tracked</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Interactive Risk Map Dashboard -->
+            <section class="map-section">
+                <h2 class="section-title">Interactive Risk Map Dashboard</h2>
+                <div class="map-container">
+                    <div class="map-controls">
+                        <div class="filter-buttons">
+                            <button class="filter-btn active" data-filter="all">All</button>
+                            <button class="filter-btn" data-filter="malaria">Malaria</button>
+                            <button class="filter-btn" data-filter="dengue">Dengue</button>
+                        </div>
+                        <div class="sort-buttons">
+                            <button class="sort-btn" data-sort="risk-high">Sort by Risk (High)</button>
+                            <button class="sort-btn" data-sort="risk-low">Sort by Risk (Low)</button>
+                            <button class="sort-btn" data-sort="region">Sort by Region</button>
+                        </div>
+                    </div>
+                    <div class="map-legend">
+                        <p class="map-description">
+                            Color-coded risk predictions for the next 1-2 weeks. Click on any region to view detailed information.
+                        </p>
+                        <div class="legend-items">
+                            <div class="legend-item">
+                                <div class="legend-color risk-low"></div>
+                                <span>Low Risk</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color risk-medium"></div>
+                                <span>Medium Risk</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color risk-high"></div>
+                                <span>High Risk</span>
+                            </div>
+                            <div class="legend-item">
+                                <div class="legend-color risk-critical"></div>
+                                <span>Critical Risk</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="map-grid" id="riskMapGrid">
+                        <!-- Risk predictions will be loaded here by JavaScript -->
+                    </div>
+                </div>
+            </section>
+
+            <!-- Key Features -->
+            <section class="features-section">
+                <h2 class="section-title">Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <div class="feature-icon">📅</div>
+                        <h3 class="feature-title">1-2 Week Forecast</h3>
+                        <p class="feature-description">
+                            Predictive forecasts of malaria and dengue transmission risk using climate-driven machine learning models.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🌡️</div>
+                        <h3 class="feature-title">Climate Data Integration</h3>
+                        <p class="feature-description">
+                            Real-time integration of temperature, humidity, and rainfall data to identify potential outbreak conditions.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🤖</div>
+                        <h3 class="feature-title">AI-Powered Predictions</h3>
+                        <p class="feature-description">
+                            Advanced machine learning models analyze climate data, satellite imagery, and mobility patterns.
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3 class="feature-title">Actionable Insights</h3>
+                        <p class="feature-description">
+                            Tailored insights for decision-makers to support resource allocation and intervention planning.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                © <span id="currentYear"></span> Climate-Driven Infectious Disease Prediction Platform
+            </p>
+            <p class="footer-subtext">
+                Empowering health authorities with early predictions of infectious disease spread
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

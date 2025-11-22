@@ -1,0 +1,121 @@
+{
+  "predictions": [
+    {
+      "id": 1,
+      "region": "Southeast Asia",
+      "disease_type": "Malaria",
+      "risk_level": "High",
+      "risk_score": 78,
+      "forecast_date": "2024-12-20T00:00:00.000Z",
+      "temperature": 28.5,
+      "humidity": 85,
+      "rainfall": 120
+    },
+    {
+      "id": 2,
+      "region": "Sub-Saharan Africa",
+      "disease_type": "Malaria",
+      "risk_level": "Critical",
+      "risk_score": 92,
+      "forecast_date": "2024-12-30T00:00:00.000Z",
+      "temperature": 30.2,
+      "humidity": 88,
+      "rainfall": 150
+    },
+    {
+      "id": 3,
+      "region": "South America",
+      "disease_type": "Dengue",
+      "risk_level": "High",
+      "risk_score": 75,
+      "forecast_date": "2024-12-28T00:00:00.000Z",
+      "temperature": 27.8,
+      "humidity": 82,
+      "rainfall": 95
+    },
+    {
+      "id": 4,
+      "region": "Central America",
+      "disease_type": "Dengue",
+      "risk_level": "Medium",
+      "risk_score": 55,
+      "forecast_date": "2025-01-01T00:00:00.000Z",
+      "temperature": 26.3,
+      "humidity": 75,
+      "rainfall": 60
+    },
+    {
+      "id": 5,
+      "region": "South Asia",
+      "disease_type": "Malaria",
+      "risk_level": "High",
+      "risk_score": 80,
+      "forecast_date": "2024-12-29T00:00:00.000Z",
+      "temperature": 29.1,
+      "humidity": 86,
+      "rainfall": 110
+    },
+    {
+      "id": 6,
+      "region": "Caribbean",
+      "disease_type": "Dengue",
+      "risk_level": "Medium",
+      "risk_score": 62,
+      "forecast_date": "2024-12-31T00:00:00.000Z",
+      "temperature": 28.7,
+      "humidity": 78,
+      "rainfall": 85
+    },
+    {
+      "id": 7,
+      "region": "West Africa",
+      "disease_type": "Malaria",
+      "risk_level": "Critical",
+      "risk_score": 88,
+      "forecast_date": "2024-12-20T00:00:00.000Z",
+      "temperature": 31.5,
+      "humidity": 90,
+      "rainfall": 140
+    },
+    {
+      "id": 8,
+      "region": "Southeast Asia",
+      "disease_type": "Dengue",
+      "risk_level": "High",
+      "risk_score": 72,
+      "forecast_date": "2024-12-30T00:00:00.000Z",
+      "temperature": 29.3,
+      "humidity": 84,
+      "rainfall": 105
+    },
+    {
+      "id": 9,
+      "region": "East Africa",
+      "disease_type": "Malaria",
+      "risk_level": "Medium",
+      "risk_score": 58,
+      "forecast_date": "2025-01-02T00:00:00.000Z",
+      "temperature": 27.2,
+      "humidity": 80,
+      "rainfall": 70
+    },
+    {
+      "id": 10,
+      "region": "Pacific Islands",
+      "disease_type": "Dengue",
+      "risk_level": "Low",
+      "risk_score": 35,
+      "forecast_date": "2025-01-03T00:00:00.000Z",
+      "temperature": 25.8,
+      "humidity": 72,
+      "rainfall": 45
+    }
+  ],
+  "stats": {
+    "total_hotspots": 10,
+    "high_risk_areas": 4,
+    "forecast_days": 14,
+    "diseases_tracked": 2
+  }
+}
+

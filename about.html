@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Climate-Driven Infectious Disease Prediction Platform</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav container">
+            <div class="nav-content">
+                <a href="index.html" class="logo">Disease Prediction Platform</a>
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link active">About</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main">
+        <div class="container container-narrow">
+            <h1 class="page-title">About the Platform</h1>
+
+            <!-- Technical Overview -->
+            <section class="content-section">
+                <h2 class="section-title">Technical Overview</h2>
+                <div class="content-card">
+                    <h3 class="content-subtitle">System Architecture</h3>
+                    <p class="content-text">
+                        The platform is built using modern web technologies including HTML5, CSS3, and JavaScript. 
+                        The system integrates climate data, satellite imagery, and population mobility patterns 
+                        to generate predictive forecasts.
+                    </p>
+                    
+                    <h3 class="content-subtitle">AI Model Description</h3>
+                    <p class="content-text">
+                        Our AI-based hotspot prediction engine uses machine learning models trained on 
+                        historical climate and disease transmission data. The models analyze patterns 
+                        in temperature, humidity, rainfall, and other environmental factors to predict 
+                        disease spread risk.
+                    </p>
+
+                    <h3 class="content-subtitle">Data Sources</h3>
+                    <ul class="content-list">
+                        <li>Climate monitoring stations (temperature, humidity, rainfall)</li>
+                        <li>Satellite imagery for environmental monitoring</li>
+                        <li>Population mobility data from anonymized sources</li>
+                        <li>Historical disease transmission records</li>
+                    </ul>
+                </div>
+            </section>
+
+            <!-- Model Inputs -->
+            <section class="content-section">
+                <h2 class="section-title">Model Inputs</h2>
+                <div class="inputs-grid">
+                    <div class="input-card">
+                        <h3 class="input-title">Climate Variables</h3>
+                        <ul class="input-list">
+                            <li>• Temperature (°C)</li>
+                            <li>• Humidity (%)</li>
+                            <li>• Rainfall (mm)</li>
+                            <li>• Wind patterns</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="input-card">
+                        <h3 class="input-title">Satellite Imagery</h3>
+                        <ul class="input-list">
+                            <li>• Land use patterns</li>
+                            <li>• Vegetation indices</li>
+                            <li>• Water body detection</li>
+                            <li>• Urban density mapping</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="input-card">
+                        <h3 class="input-title">Population Mobility</h3>
+                        <ul class="input-list">
+                            <li>• Movement patterns</li>
+                            <li>• Population density</li>
+                            <li>• Migration flows</li>
+                            <li>• Travel networks</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prediction Methodology -->
+            <section class="content-section">
+                <h2 class="section-title">Prediction Methodology</h2>
+                <div class="content-card">
+                    <h3 class="content-subtitle">How Predictions Work</h3>
+                    <p class="content-text">
+                        The system processes real-time and historical data through machine learning algorithms 
+                        that identify patterns associated with disease outbreaks. These patterns are then 
+                        used to forecast risk levels for specific geographic regions.
+                    </p>
+
+                    <h3 class="content-subtitle">Risk Score Calculation</h3>
+                    <p class="content-text">
+                        Risk scores are calculated on a scale from 0-100, combining multiple factors:
+                    </p>
+                    <ul class="content-list">
+                        <li>Climate suitability for vector breeding (40%)</li>
+                        <li>Historical transmission patterns (30%)</li>
+                        <li>Population mobility and density (20%)</li>
+                        <li>Environmental conditions (10%)</li>
+                    </ul>
+
+                    <h3 class="content-subtitle">Forecast Timeline</h3>
+                    <p class="content-text">
+                        The platform provides predictions for 1-2 weeks in advance, allowing health 
+                        authorities sufficient time to prepare and implement preventive measures.
+                    </p>
+                </div>
+            </section>
+
+            <!-- Use Cases -->
+            <section class="content-section">
+                <h2 class="section-title">Use Cases</h2>
+                <div class="use-cases-grid">
+                    <div class="use-case-card">
+                        <h3 class="use-case-title">Public Health Agencies</h3>
+                        <p class="use-case-text">
+                            Plan resource allocation, vector control programs, and community alerts 
+                            based on predicted risk levels.
+                        </p>
+                    </div>
+                    
+                    <div class="use-case-card">
+                        <h3 class="use-case-title">Epidemiologists</h3>
+                        <p class="use-case-text">
+                            Research climate-disease relationships and validate prediction models 
+                            using historical data.
+                        </p>
+                    </div>
+                    
+                    <div class="use-case-card">
+                        <h3 class="use-case-title">NGOs</h3>
+                        <p class="use-case-text">
+                            Identify high-risk areas for targeted interventions and community 
+                            health programs.
+                        </p>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p class="footer-text">
+                © <span id="currentYear"></span> Climate-Driven Infectious Disease Prediction Platform
+            </p>
+            <p class="footer-subtext">
+                Empowering health authorities with early predictions of infectious disease spread
+            </p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+

@@ -4,60 +4,24 @@ An AI-powered web system designed to forecast the spread of climate-sensitive in
 
 ## Tech Stack
 
-- **Next.js 14** - React framework with App Router
-- **TypeScript** - Type safety
-- **Tailwind CSS** - Styling with earth-tone color palette
-- **SQLite** - Database for storing risk predictions
-- **better-sqlite3** - SQLite driver for Node.js
+- **HTML5** - Semantic markup
+- **CSS3** - Styling with earth-tone color palette
+- **Vanilla JavaScript** - Form validation and interactive features
+- **Static JSON** - Sample prediction data (mocked AI model)
 
 ## Project Structure
 
 ```
-├── app/
-│   ├── about/          # About page
-│   ├── contact/        # Contact page with form validation
-│   ├── globals.css     # Global styles with Tailwind
-│   ├── layout.tsx      # Root layout with Header/Footer
-│   └── page.tsx        # Home page with risk map
-├── components/
-│   ├── Header.tsx      # Navigation header
-│   ├── Footer.tsx      # Footer component
-│   ├── RiskMap.tsx     # Interactive risk map dashboard
-│   ├── KeyFeatures.tsx # Key features section
-│   └── QuickStats.tsx  # Quick statistics cards
-├── lib/
-│   └── db.ts           # Database utilities and queries
-├── scripts/
-│   └── init-db.js      # Database initialization script
-└── database/
-    └── predictions.db  # SQLite database (generated)
+├── index.html          # Home page with risk map dashboard
+├── about.html          # About page with technical details
+├── contact.html        # Contact page with form validation
+├── css/
+│   └── styles.css      # All styling with earth-tone palette
+├── js/
+│   └── script.js       # JavaScript for interactions and validation
+└── data/
+    └── predictions.json # Sample risk prediction data
 ```
-
-## Getting Started
-
-### Prerequisites
-
-- Node.js 18+ 
-- npm or yarn
-
-### Installation
-
-1. Install dependencies:
-```bash
-npm install
-```
-
-2. Initialize the database:
-```bash
-npm run db:init
-```
-
-3. Run the development server:
-```bash
-npm run dev
-```
-
-4. Open [http://localhost:3000](http://localhost:3000) in your browser.
 
 ## Features
 
@@ -66,76 +30,89 @@ npm run dev
 ✅ **Interactive Risk Map Dashboard**
 - Displays predicted hotspots with color-coded overlays
 - Shows risk levels (Low, Medium, High, Critical)
-- Displays detailed information for each region
+- Clickable cards with detailed information
+- Loads data from static JSON file
 
 ✅ **Three-Page Website Structure**
-- **Home**: Overview, risk map, key features, quick stats
-- **About**: Technical description, model inputs, system architecture
-- **Contact**: Contact form with JavaScript validation
+- **Home (index.html)**: Overview, risk map, key features, quick stats
+- **About (about.html)**: Technical description, model inputs, system architecture
+- **Contact (contact.html)**: Contact form with JavaScript validation
 
 ✅ **JavaScript-Based Interaction**
-- Form validation on Contact page
-- Real-time error messages
-- Success feedback
+- Form validation on Contact page (real-time and on-submit)
+- Map interaction (clickable risk cards)
+- Dynamic data loading from JSON
+- Error handling and user feedback
 
-✅ **Sample Data Display**
-- 10 sample risk predictions from SQLite database
-- Quick statistics cards
-- Climate data (temperature, humidity, rainfall)
+✅ **Basic Layout and Styling**
+- Clean, minimal layout with earth-tone color palette
+- Responsive design
+- Clear visual hierarchy
+- Navigation bar on all pages
+- Accessible font sizes
 
-## Database Schema
+## Getting Started
 
-### risk_predictions
-- `id` - Primary key
-- `region` - Geographic region name
-- `disease_type` - Disease (Malaria/Dengue)
-- `risk_level` - Risk level (Low/Medium/High/Critical)
-- `risk_score` - Risk score (0-100)
-- `forecast_date` - Forecast date
-- `temperature` - Temperature in Celsius
-- `humidity` - Humidity percentage
-- `rainfall` - Rainfall in mm
-- `created_at` - Timestamp
+### Running Locally
 
-### quick_stats
-- `id` - Primary key (always 1)
-- `total_hotspots` - Total number of hotspots
-- `high_risk_areas` - Number of high-risk areas
-- `forecast_days` - Forecast period in days
-- `diseases_tracked` - Number of diseases tracked
+1. **Simple HTTP Server** (Python 3):
+```bash
+python3 -m http.server 8000
+```
+
+2. **Or using Node.js http-server**:
+```bash
+npx http-server -p 8000
+```
+
+3. **Or using PHP**:
+```bash
+php -S localhost:8000
+```
+
+4. Open [http://localhost:8000](http://localhost:8000) in your browser.
+
+### File Structure
+
+- All HTML files are in the root directory
+- CSS is in `css/styles.css`
+- JavaScript is in `js/script.js`
+- Sample data is in `data/predictions.json`
 
 ## Design Guidelines
 
 - **Color Palette**: Earth-tone colors (browns, tans, greens)
 - **Layout**: Clean, minimal design
 - **Typography**: Clear visual hierarchy
-- **Accessibility**: Accessible font sizes, keyboard navigation
+- **Accessibility**: Accessible font sizes, semantic HTML
 
-## Development
+## Data Format
 
-### Build for Production
+The `data/predictions.json` file contains:
+- `predictions`: Array of risk prediction objects
+- `stats`: Quick statistics for the dashboard
 
-```bash
-npm run build
-npm start
-```
+Each prediction includes:
+- Region name
+- Disease type (Malaria/Dengue)
+- Risk level (Low/Medium/High/Critical)
+- Risk score (0-100)
+- Forecast date
+- Climate data (temperature, humidity, rainfall)
 
-### Database Management
+## Browser Support
 
-The database is automatically initialized on first run. To reset the database:
-
-```bash
-npm run db:init
-```
+- Modern browsers (Chrome, Firefox, Safari, Edge)
+- Requires JavaScript enabled
+- Uses Fetch API for loading JSON data
 
 ## Notes
 
-- The AI model is mocked with static JSON data stored in SQLite
-- No backend API required - all data is served from SQLite
+- The AI model is mocked with static JSON data
+- No backend required - fully static website
 - Form submissions are logged to console (no actual email sending)
+- All interactions are client-side only
 
 ## License
 
 This project is created for educational purposes as part of Assignment 3.
-
-
